@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boba Bliss</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Boba Bliss 🧋</h1>
+        <div id="cart-icon">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2 style="text-align: center; margin-top: 2rem;">Our Menu</h2>
+            <div id="menu-container">
+                <!-- Drink items will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <h2>Your Order</h2>
+            <div id="cart-items">
+                <!-- Cart items will be injected here -->
+            </div>
+            <div id="cart-total">Total: $0.00</div>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Customization Modal -->
+    <div id="customize-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-customize">&times;</span>
+            <h2 id="customize-drink-name">Customize Your Drink</h2>
+
+            <label>Sugar Level:</label>
+            <select id="sugar-level">
+                <option value="100%">100%</option>
+                <option value="75%">75%</option>
+                <option value="50%">50%</option>
+                <option value="25%">25%</option>
+                <option value="0%">0%</option>
+            </select>
+
+            <label>Ice Level:</label>
+            <select id="ice-level">
+                <option value="Normal">Normal Ice</option>
+                <option value="Less">Less Ice</option>
+                <option value="None">No Ice</option>
+            </select>
+
+            <label>Toppings (+$0.50 each):</label>
+            <div id="toppings-options">
+                <label><input type="checkbox" value="Bobas" class="topping"> Pearls</label>
+                <label><input type="checkbox" value="Pudding" class="topping"> Pudding</label>
+                <label><input type="checkbox" value="Jelly" class="topping"> Lychee Jelly</label>
+            </div>
+
+            <button id="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
